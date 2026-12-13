@@ -1,0 +1,1 @@
+{"asset": {"roc_auc": 0.849, "brier": 0.148, "holdout_rows": 600}, "forecast": {"mae_units": 2.559, "seasonal_naive_mae_units": 4.817, "holdout_hours": 720}, "inventory": {"mae_units": 1.733, "holdout_rows": 360}, "retrieval": {"cases": 7, "recall_at_3": 1.0, "mrr": 1.0, "scope": "hand-authored synthetic retrieval questions; not production accuracy"}}

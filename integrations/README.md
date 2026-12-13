@@ -1,0 +1,5 @@
+# External integration boundaries
+No external service is called by the default application. The Foundry contract is a proposed object/link mapping, not a deployed ontology or API connector. In an authorized developer sandbox, create object types and links, map synthetic datasets and verify tenant permissions and read-only access with the official SDK before adding a connector. Never use Army VANTAGE data or credentials.
+The Databricks example takes pre-created synthetic source and destination table names; execute only with permissions in a sandbox. The LangGraph example is advisory and is not connected to the default server.
+For an actual LLM or LoRA experiment, use an approved small open model, synthetic manual Q&A, disjoint training/evaluation splits, and compare held-out groundedness against the extractive baseline. No fine-tuning is included or claimed.
+For MLflow, export the local evaluation metrics to an authorized tracking server; for PostgreSQL/pgvector, migrate SQLite schemas and verify row-level security and retrieval quality before switching. These are future tasks, not implemented integrations.

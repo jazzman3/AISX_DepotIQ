@@ -1,0 +1,44 @@
+{
+  "status": "local mapping proposal only; not a Foundry SDK integration",
+  "objects": {
+    "Asset": {
+      "primaryKey": "id",
+      "properties": [
+        "tenant",
+        "name",
+        "temperature",
+        "vibration",
+        "age",
+        "load"
+      ]
+    },
+    "Part": {
+      "primaryKey": "id",
+      "properties": [
+        "tenant",
+        "name",
+        "on_hand",
+        "lead_days"
+      ]
+    },
+    "WorkOrder": {
+      "primaryKey": "id",
+      "properties": [
+        "tenant",
+        "status"
+      ]
+    }
+  },
+  "links": [
+    {
+      "from": "Asset",
+      "to": "Part",
+      "type": "requires_part"
+    },
+    {
+      "from": "Asset",
+      "to": "WorkOrder",
+      "type": "has_work_order"
+    }
+  ]
+}
